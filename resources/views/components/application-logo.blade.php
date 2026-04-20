@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo.png') }}" alt="Student Management System" style="height: 36px; width: auto;">
